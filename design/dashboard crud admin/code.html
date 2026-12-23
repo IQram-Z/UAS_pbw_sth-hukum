@@ -1,0 +1,351 @@
+<!DOCTYPE html><html lang="id"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Dashboard &amp; CRUD Admin/Editor — Sekolah Tinggi Hukum (STH)</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'primary': '#142B49',
+        'on-primary': '#FFFFFF',
+        'primary-container': '#EBF1FF',
+        'on-primary-container': '#0D1B2A',
+        'secondary': '#24466D',
+        'on-secondary': '#FFFFFF',
+        'royal-blue': '#315784',
+        'on-royal-blue': '#FFFFFF',
+        'deep-navy': '#0D1B2A',
+        'on-deep-navy': '#FFFFFF',
+        'accent': '#C5A044',
+        'on-accent': '#0D1B2A',
+        'accent-light': '#E5D3A0',
+        'on-accent-light': '#0D1B2A',
+        'surface': '#FFFFFF',
+        'on-surface': '#374151',
+        'on-surface-strong': '#142B49',
+        'on-surface-variant': '#6B7280',
+        'surface-container-low': '#F8F9FB',
+        'surface-container': '#F1F3F5',
+        'outline': '#CBD5E1',
+        'outline-variant': '#E1E5EB',
+        'success': '#15803D',
+        'on-success': '#FFFFFF',
+        'success-container': '#DCFCE7',
+        'on-success-container': '#14532D',
+        'warning': '#B45309',
+        'on-warning': '#FFFFFF',
+        'warning-container': '#FEF3C7',
+        'on-warning-container': '#78350F',
+        'error': '#B91C1C',
+        'on-error': '#FFFFFF',
+        'error-container': '#FEE2E2',
+        'on-error-container': '#7F1D1D',
+      },
+      borderRadius: {
+        'sm': '4px',
+        'DEFAULT': '6px',
+        'md': '8px',
+        'lg': '8px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '64px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Libre Baskerville"', 'sans-serif'],
+        'headline': ['"Libre Baskerville"', 'sans-serif'],
+        'title': ['"Inter"', 'sans-serif'],
+        'body': ['"Inter"', 'sans-serif'],
+        'label': ['"Inter"', 'sans-serif'],
+      },
+      fontSize: {
+        'display-lg': ['44px', { lineHeight: '54px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'display-lg-mobile': ['30px', { lineHeight: '38px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-lg': ['36px', { lineHeight: '46px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-lg-mobile': ['26px', { lineHeight: '34px', letterSpacing: '-0.15px', fontWeight: '700' }],
+        'headline-md': ['28px', { lineHeight: '36px', letterSpacing: '0px', fontWeight: '700' }],
+        'headline-sm': ['22px', { lineHeight: '30px', letterSpacing: '0px', fontWeight: '700' }],
+        'title-lg': ['18px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '700' }],
+        'title-md': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-sm': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'body-lg': ['18px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['15px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['13px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.15px', fontWeight: '600' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '600' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.3px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '150ms',
+        'surface-enter': '200ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Libre+Baskerville:wght@700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>.material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; } [hidden] { display: none !important; }</style>
+</head>
+<body class="bg-surface-container-low text-on-surface font-body antialiased overflow-x-hidden">
+  <div class="min-h-[1024px] flex flex-col lg:flex-row" data-stitch-vh="min-h-[1024px]===min-h-screen">
+
+    <!-- Deep Navy Sidebar (#0D1B2A) -->
+    <aside class="w-full lg:w-64 bg-deep-navy text-on-deep-navy shrink-0 flex flex-col justify-between border-b lg:border-b-0 lg:border-r border-secondary/40">
+      <div>
+        <div class="h-16 px-5 flex items-center gap-3 border-b border-secondary/40">
+          <span class="material-symbols-outlined text-accent text-[22px]" aria-hidden="true">balance</span>
+          <span class="font-headline text-title-md text-on-deep-navy">STH Admin</span>
+        </div>
+        <nav aria-label="Navigasi Dashboard" class="p-3 space-y-1">
+          <a href="#" class="flex items-center gap-3 px-3 py-2.5 rounded-sm bg-primary text-on-primary font-label text-label-md border-l-2 border-accent">
+            <span class="material-symbols-outlined text-[18px]" aria-hidden="true">dashboard</span>
+            <span>Dashboard</span>
+          </a>
+          <a href="#" class="flex items-center gap-3 px-3 py-2.5 rounded-sm text-accent-light hover:bg-secondary/40 font-body text-body-sm">
+            <span class="material-symbols-outlined text-[18px]" aria-hidden="true">gavel</span>
+            <span>Layanan Bantuan Hukum</span>
+          </a>
+          <a href="#" class="flex items-center gap-3 px-3 py-2.5 rounded-sm text-accent-light hover:bg-secondary/40 font-body text-body-sm">
+            <span class="material-symbols-outlined text-[18px]" aria-hidden="true">article</span>
+            <span>Artikel Hukum</span>
+          </a>
+          <a href="#" class="flex items-center gap-3 px-3 py-2.5 rounded-sm text-accent-light hover:bg-secondary/40 font-body text-body-sm">
+            <span class="material-symbols-outlined text-[18px]" aria-hidden="true">category</span>
+            <span>Kategori Hukum</span>
+          </a>
+          <a href="#" class="flex items-center gap-3 px-3 py-2.5 rounded-sm text-accent-light hover:bg-secondary/40 font-body text-body-sm">
+            <span class="material-symbols-outlined text-[18px]" aria-hidden="true">menu_book</span>
+            <span>Referensi Hukum</span>
+          </a>
+          <a href="#" class="flex items-center gap-3 px-3 py-2.5 rounded-sm text-accent-light hover:bg-secondary/40 font-body text-body-sm">
+            <span class="material-symbols-outlined text-[18px]" aria-hidden="true">inbox</span>
+            <span>Permohonan Konsultasi</span>
+          </a>
+          <div class="pt-3 mt-3 border-t border-secondary/40">
+            <span class="px-3 font-label text-label-sm text-accent uppercase tracking-wider">Khusus Admin</span>
+            <a href="#" class="mt-1 flex items-center gap-3 px-3 py-2.5 rounded-sm text-accent-light hover:bg-secondary/40 font-body text-body-sm">
+              <span class="material-symbols-outlined text-[18px]" aria-hidden="true">manage_accounts</span>
+              <span>Manajemen Pengguna</span>
+            </a>
+          </div>
+        </nav>
+      </div>
+      <div class="p-4 border-t border-secondary/40">
+        <a href="../login-internal/LoginInternal.html" class="flex items-center gap-2 font-label text-label-md text-accent-light hover:text-on-deep-navy">
+          <span class="material-symbols-outlined text-[18px]" aria-hidden="true">logout</span>
+          <span>Keluar Sesi</span>
+        </a>
+      </div>
+    </aside>
+
+    <!-- Main Content -->
+    <div class="flex-1 flex flex-col min-w-0">
+      <!-- Topbar -->
+      <header class="h-16 bg-surface border-b border-outline-variant px-6 flex items-center justify-between gap-4">
+        <h1 class="font-headline text-title-lg text-primary min-w-0">Manajemen Konten Layanan &amp; Artikel Hukum</h1>
+        <div class="flex items-center gap-3">
+          <span class="font-label text-label-sm px-2.5 py-1 rounded-sm bg-primary-container text-on-primary-container">Peran: Admin</span>
+          <span class="hidden sm:inline font-body text-body-sm text-on-surface">Dr. Ratna Kusuma</span>
+        </div>
+      </header>
+
+      <main class="p-6 space-y-6">
+        <!-- Summary Stats -->
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
+          <div class="p-5 bg-surface border border-outline-variant rounded-md">
+            <span class="font-label text-label-md text-on-surface-variant">Layanan Bantuan Hukum</span>
+            <p class="font-headline text-headline-md text-primary tabular-nums mt-1">14</p>
+          </div>
+          <div class="p-5 bg-surface border border-outline-variant rounded-md">
+            <span class="font-label text-label-md text-on-surface-variant">Artikel Hukum Terbit</span>
+            <p class="font-headline text-headline-md text-primary tabular-nums mt-1">38</p>
+          </div>
+          <div class="p-5 bg-surface border border-outline-variant rounded-md">
+            <span class="font-label text-label-md text-on-surface-variant">Permohonan Masuk</span>
+            <p class="font-headline text-headline-md text-primary tabular-nums mt-1">42</p>
+          </div>
+          <div class="p-5 bg-surface border border-outline-variant rounded-md">
+            <span class="font-label text-label-md text-on-surface-variant">Referensi Peraturan</span>
+            <p class="font-headline text-headline-md text-primary tabular-nums mt-1">65</p>
+          </div>
+        </div>
+
+        <!-- Toolbar + CRUD Table -->
+        <div class="bg-surface border border-outline-variant rounded-md">
+          <div class="p-5 border-b border-outline-variant flex flex-col sm:flex-row sm:items-center justify-between gap-4">
+            <div>
+              <h2 class="font-headline text-title-lg text-primary">Daftar Layanan &amp; Artikel</h2>
+              <p class="font-body text-body-sm text-on-surface-variant">Kelola entri layanan bantuan hukum dan artikel akademik.</p>
+            </div>
+            <button id="open-crud-modal" type="button" class="inline-flex items-center justify-center gap-2 px-4 py-2.5 rounded-sm bg-primary text-on-primary hover:bg-secondary font-label text-label-lg transition-colors duration-state-change">
+              <span class="material-symbols-outlined text-[18px]" aria-hidden="true">add</span>
+              <span>Tambah Entri Baru</span>
+            </button>
+          </div>
+
+          <div class="overflow-x-auto">
+            <table class="w-full text-left border-collapse">
+              <thead>
+                <tr class="bg-surface-container-low border-b border-outline-variant">
+                  <th scope="col" class="px-4 py-3 font-label text-label-md text-on-surface-strong">Judul &amp; Slug</th>
+                  <th scope="col" class="px-4 py-3 font-label text-label-md text-on-surface-strong">Jenis</th>
+                  <th scope="col" class="px-4 py-3 font-label text-label-md text-on-surface-strong">Kategori</th>
+                  <th scope="col" class="px-4 py-3 font-label text-label-md text-on-surface-strong">Status</th>
+                  <th scope="col" class="px-4 py-3 font-label text-label-md text-on-surface-strong text-right">Aksi</th>
+                </tr>
+              </thead>
+              <tbody class="divide-y divide-outline-variant">
+                <tr class="hover:bg-surface-container-low">
+                  <td class="px-4 py-3.5">
+                    <div class="font-title text-title-sm text-on-surface-strong">Konsultasi Sengketa Kontrak &amp; Wanprestasi</div>
+                    <div class="font-body text-body-sm text-on-surface-variant">/layanan-hukum/sengketa-kontrak-wanprestasi</div>
+                  </td>
+                  <td class="px-4 py-3.5 font-body text-body-sm text-on-surface">Service</td>
+                  <td class="px-4 py-3.5 font-body text-body-sm text-on-surface">Hukum Perdata</td>
+                  <td class="px-4 py-3.5">
+                    <span class="inline-block px-2 py-0.5 rounded-sm bg-success-container text-on-success-container font-label text-label-sm">Terpublikasi</span>
+                  </td>
+                  <td class="px-4 py-3.5 text-right space-x-2">
+                    <button type="button" class="px-2.5 py-1 rounded-sm border border-outline-variant text-label-sm text-primary hover:bg-primary-container">Ubah</button>
+                  </td>
+                </tr>
+                <tr class="hover:bg-surface-container-low">
+                  <td class="px-4 py-3.5">
+                    <div class="font-title text-title-sm text-on-surface-strong">Implementasi Keadilan Restoratif dalam KUHAP</div>
+                    <div class="font-body text-body-sm text-on-surface-variant">/artikel-hukum/keadilan-restoratif-kuhap</div>
+                  </td>
+                  <td class="px-4 py-3.5 font-body text-body-sm text-on-surface">Article</td>
+                  <td class="px-4 py-3.5 font-body text-body-sm text-on-surface">Hukum Pidana</td>
+                  <td class="px-4 py-3.5">
+                    <span class="inline-block px-2 py-0.5 rounded-sm bg-success-container text-on-success-container font-label text-label-sm">Terpublikasi</span>
+                  </td>
+                  <td class="px-4 py-3.5 text-right space-x-2">
+                    <button type="button" class="px-2.5 py-1 rounded-sm border border-outline-variant text-label-sm text-primary hover:bg-primary-container">Ubah</button>
+                  </td>
+                </tr>
+                <tr class="hover:bg-surface-container-low">
+                  <td class="px-4 py-3.5">
+                    <div class="font-title text-title-sm text-on-surface-strong">Pendampingan Perselisihan Hubungan Industrial</div>
+                    <div class="font-body text-body-sm text-on-surface-variant">/layanan-hukum/hubungan-industrial</div>
+                  </td>
+                  <td class="px-4 py-3.5 font-body text-body-sm text-on-surface">Service</td>
+                  <td class="px-4 py-3.5 font-body text-body-sm text-on-surface">Ketenagakerjaan</td>
+                  <td class="px-4 py-3.5">
+                    <span class="inline-block px-2 py-0.5 rounded-sm bg-surface-container text-on-surface font-label text-label-sm">Draf</span>
+                  </td>
+                  <td class="px-4 py-3.5 text-right space-x-2">
+                    <button type="button" class="px-2.5 py-1 rounded-sm border border-outline-variant text-label-sm text-primary hover:bg-primary-container">Ubah</button>
+                  </td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </main>
+    </div>
+  </div>
+
+  <!-- CRUD Form Modal -->
+  <div id="crud-modal" hidden class="fixed inset-0 z-50 bg-deep-navy/60 flex items-center justify-center p-4">
+    <div class="bg-surface border border-outline-variant rounded-md w-full max-w-2xl max-h-[921px] overflow-y-auto p-6 space-y-5" data-stitch-vh="max-h-[921px]===max-h-[90vh]">
+      <div class="flex items-center justify-between border-b border-outline-variant pb-4">
+        <h2 class="font-headline text-headline-sm text-primary">Form Konten Layanan / Artikel Hukum</h2>
+        <button id="close-crud-modal" type="button" aria-label="Tutup form" class="p-1.5 rounded-sm border border-outline-variant text-on-surface hover:bg-surface-container">
+          <span class="material-symbols-outlined text-[20px]">close</span>
+        </button>
+      </div>
+      <form class="space-y-4">
+        <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+          <label class="flex flex-col gap-1">
+            <span class="font-label text-label-md text-on-surface-strong">Judul</span>
+            <input type="text" placeholder="Judul layanan atau artikel" class="px-3 py-2 rounded-sm border border-outline text-body-sm">
+          </label>
+          <label class="flex flex-col gap-1">
+            <span class="font-label text-label-md text-on-surface-strong">Slug URL</span>
+            <input type="text" placeholder="contoh-slug-hukum" class="px-3 py-2 rounded-sm border border-outline text-body-sm">
+          </label>
+        </div>
+        <div class="grid grid-cols-1 sm:grid-cols-3 gap-4">
+          <label class="flex flex-col gap-1">
+            <span class="font-label text-label-md text-on-surface-strong">Jenis</span>
+            <select class="px-3 py-2 rounded-sm border border-outline text-body-sm">
+              <option value="service">Layanan (Service)</option>
+              <option value="article">Artikel (Article)</option>
+            </select>
+          </label>
+          <label class="flex flex-col gap-1">
+            <span class="font-label text-label-md text-on-surface-strong">Kategori Hukum</span>
+            <select class="px-3 py-2 rounded-sm border border-outline text-body-sm">
+              <option>Hukum Perdata</option>
+              <option>Hukum Pidana</option>
+              <option>Hukum Keluarga</option>
+              <option>Ketenagakerjaan</option>
+            </select>
+          </label>
+          <label class="flex flex-col gap-1">
+            <span class="font-label text-label-md text-on-surface-strong">Status Publikasi</span>
+            <select class="px-3 py-2 rounded-sm border border-outline text-body-sm">
+              <option>Terpublikasi</option>
+              <option>Draf</option>
+            </select>
+          </label>
+        </div>
+        <label class="flex flex-col gap-1">
+          <span class="font-label text-label-md text-on-surface-strong">Ringkasan</span>
+          <textarea rows="2" placeholder="Ringkasan singkat konten..." class="px-3 py-2 rounded-sm border border-outline text-body-sm"></textarea>
+        </label>
+        <label class="flex flex-col gap-1">
+          <span class="font-label text-label-md text-on-surface-strong">Isi Artikel / Prosedur Layanan</span>
+          <textarea rows="3" placeholder="Uraian lengkap isi artikel atau prosedur pelayanan..." class="px-3 py-2 rounded-sm border border-outline text-body-sm"></textarea>
+        </label>
+        <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+          <label class="flex flex-col gap-1">
+            <span class="font-label text-label-md text-on-surface-strong">Gambar Utama</span>
+            <input type="file" accept="image/*" class="text-body-sm">
+          </label>
+          <label class="flex flex-col gap-1">
+            <span class="font-label text-label-md text-on-surface-strong">Lampiran Dokumen (PDF)</span>
+            <input type="file" accept=".pdf" class="text-body-sm">
+          </label>
+        </div>
+        <label class="flex flex-col gap-1">
+          <span class="font-label text-label-md text-on-surface-strong">Referensi Hukum Terkait</span>
+          <input type="text" placeholder="Contoh: UU No. 16 Tahun 2011, KUHPerdata Pasal 1338" class="px-3 py-2 rounded-sm border border-outline text-body-sm">
+        </label>
+        <div class="pt-4 border-t border-outline-variant flex justify-end gap-3">
+          <button id="cancel-crud" type="button" class="px-4 py-2 rounded-sm border border-outline text-label-lg text-on-surface">Batal</button>
+          <button type="submit" class="px-5 py-2 rounded-sm bg-primary text-on-primary font-label text-label-lg hover:bg-secondary">Simpan Entri</button>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <script>
+    const modal = document.getElementById('crud-modal');
+    document.getElementById('open-crud-modal').addEventListener('click', () => modal.removeAttribute('hidden'));
+    document.getElementById('close-crud-modal').addEventListener('click', () => modal.setAttribute('hidden', ''));
+    document.getElementById('cancel-crud').addEventListener('click', () => modal.setAttribute('hidden', ''));
+  </script>
+
+
+</body></html>

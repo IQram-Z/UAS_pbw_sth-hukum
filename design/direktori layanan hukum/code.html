@@ -1,0 +1,438 @@
+<!DOCTYPE html><html lang="id"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Direktori Layanan Hukum — Sekolah Tinggi Hukum (STH)</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'primary': '#142B49',
+        'on-primary': '#FFFFFF',
+        'primary-container': '#EBF1FF',
+        'on-primary-container': '#0D1B2A',
+        'secondary': '#24466D',
+        'on-secondary': '#FFFFFF',
+        'royal-blue': '#315784',
+        'on-royal-blue': '#FFFFFF',
+        'deep-navy': '#0D1B2A',
+        'on-deep-navy': '#FFFFFF',
+        'accent': '#C5A044',
+        'on-accent': '#0D1B2A',
+        'accent-light': '#E5D3A0',
+        'on-accent-light': '#0D1B2A',
+        'surface': '#FFFFFF',
+        'on-surface': '#374151',
+        'on-surface-strong': '#142B49',
+        'on-surface-variant': '#6B7280',
+        'surface-container-low': '#F8F9FB',
+        'surface-container': '#F1F3F5',
+        'outline': '#CBD5E1',
+        'outline-variant': '#E1E5EB',
+        'success': '#15803D',
+        'on-success': '#FFFFFF',
+        'success-container': '#DCFCE7',
+        'on-success-container': '#14532D',
+        'warning': '#B45309',
+        'on-warning': '#FFFFFF',
+        'warning-container': '#FEF3C7',
+        'on-warning-container': '#78350F',
+        'error': '#B91C1C',
+        'on-error': '#FFFFFF',
+        'error-container': '#FEE2E2',
+        'on-error-container': '#7F1D1D',
+      },
+      borderRadius: {
+        'sm': '4px',
+        'DEFAULT': '6px',
+        'md': '8px',
+        'lg': '8px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '64px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Libre Baskerville"', 'sans-serif'],
+        'headline': ['"Libre Baskerville"', 'sans-serif'],
+        'title': ['"Inter"', 'sans-serif'],
+        'body': ['"Inter"', 'sans-serif'],
+        'label': ['"Inter"', 'sans-serif'],
+      },
+      fontSize: {
+        'display-lg': ['44px', { lineHeight: '54px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'display-lg-mobile': ['30px', { lineHeight: '38px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-lg': ['36px', { lineHeight: '46px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-lg-mobile': ['26px', { lineHeight: '34px', letterSpacing: '-0.15px', fontWeight: '700' }],
+        'headline-md': ['28px', { lineHeight: '36px', letterSpacing: '0px', fontWeight: '700' }],
+        'headline-sm': ['22px', { lineHeight: '30px', letterSpacing: '0px', fontWeight: '700' }],
+        'title-lg': ['18px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '700' }],
+        'title-md': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-sm': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'body-lg': ['18px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['15px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['13px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.15px', fontWeight: '600' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '600' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.3px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '150ms',
+        'surface-enter': '200ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Libre+Baskerville:wght@700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>.material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; } [hidden] { display: none !important; }</style>
+</head>
+<body class="bg-surface text-on-surface font-body antialiased overflow-x-hidden">
+  <div class="min-h-[1024px] flex flex-col" data-stitch-vh="min-h-[1024px]===min-h-screen">
+
+    <!-- Sticky White Header -->
+    <header class="sticky top-0 z-40 bg-surface border-b border-outline-variant">
+      <div class="max-w-[1280px] mx-auto px-4 sm:px-6 lg:px-8 h-20 flex items-center justify-between gap-4">
+        <a href="../beranda/Beranda.html" class="flex items-center gap-3 min-w-0">
+          <div class="w-10 h-10 rounded-sm bg-primary flex items-center justify-center border border-accent shrink-0">
+            <span class="material-symbols-outlined text-accent text-[22px]" aria-hidden="true">balance</span>
+          </div>
+          <div class="flex flex-col min-w-0">
+            <span data-design-text-token="title-md" class="font-headline text-title-md text-primary leading-tight">Sekolah Tinggi Hukum</span>
+            <span data-design-text-token="label-sm" class="font-label text-label-sm text-on-surface-variant">Institusi Pendidikan &amp; Bantuan Hukum</span>
+          </div>
+        </a>
+        <nav aria-label="Navigasi Utama" class="hidden lg:flex items-center gap-6">
+          <a href="../beranda/Beranda.html" class="font-label text-label-lg text-on-surface hover:text-primary">Beranda</a>
+          <a href="../profil-institusi/ProfilInstitusi.html" class="font-label text-label-lg text-on-surface hover:text-primary">Profil</a>
+          <a href="../profil-institusi/ProfilInstitusi.html#program-studi" class="font-label text-label-lg text-on-surface hover:text-primary">Program Studi</a>
+          <a href="DirektoriLayananHukum.html" class="font-label text-label-lg text-primary border-b-2 border-accent py-1">Layanan Hukum</a>
+          <a href="../artikel-hukum/ArtikelHukum.html" class="font-label text-label-lg text-on-surface hover:text-primary">Artikel Hukum</a>
+          <a href="../profil-institusi/ProfilInstitusi.html#berita" class="font-label text-label-lg text-on-surface hover:text-primary">Informasi</a>
+        </nav>
+        <div class="flex items-center gap-3">
+          <a href="../permohonan-konsultasi/PermohonanKonsultasi.html" class="hidden sm:inline-flex items-center justify-center gap-2 px-5 py-2.5 rounded-sm bg-accent text-on-accent hover:bg-accent-light transition-colors duration-state-change">
+            <span data-design-text-token="label-lg" class="font-label text-label-lg">Ajukan Konsultasi</span>
+          </a>
+          <button id="mobile-menu-btn" type="button" aria-label="Buka menu navigasi" class="lg:hidden inline-flex items-center justify-center w-10 h-10 rounded-sm border border-outline-variant text-primary">
+            <span class="material-symbols-outlined text-[22px]">menu</span>
+          </button>
+        </div>
+      </div>
+      <div id="mobile-menu" hidden class="lg:hidden border-t border-outline-variant bg-surface px-4 py-4 space-y-2">
+        <a href="../beranda/Beranda.html" class="block py-2 font-body text-body-md text-on-surface">Beranda</a>
+        <a href="../profil-institusi/ProfilInstitusi.html" class="block py-2 font-body text-body-md text-on-surface">Profil &amp; Akademik</a>
+        <a href="DirektoriLayananHukum.html" class="block py-2 font-label text-label-lg text-primary">Layanan Hukum</a>
+        <a href="../artikel-hukum/ArtikelHukum.html" class="block py-2 font-body text-body-md text-on-surface">Artikel Hukum</a>
+        <a href="../permohonan-konsultasi/PermohonanKonsultasi.html" class="block text-center mt-3 px-4 py-2.5 rounded-sm bg-accent text-on-accent font-label text-label-lg">Ajukan Konsultasi</a>
+      </div>
+    </header>
+
+    <main class="flex-1">
+      <!-- Navy Page Header + Breadcrumb -->
+      <section class="bg-primary text-on-primary py-12">
+        <div class="max-w-[1280px] mx-auto px-4 sm:px-6 lg:px-8">
+          <nav aria-label="Breadcrumb" class="flex items-center gap-2 font-body text-body-sm text-accent-light mb-4">
+            <a href="../beranda/Beranda.html" class="hover:text-on-primary">Beranda</a>
+            <span class="material-symbols-outlined text-[16px]" aria-hidden="true">chevron_right</span>
+            <span class="text-on-primary">Direktori Layanan Hukum</span>
+          </nav>
+          <h1 data-design-text-token="headline-lg" class="font-headline text-headline-lg-mobile lg:text-headline-lg text-on-primary">Direktori Layanan Bantuan Hukum</h1>
+          <p data-design-text-token="body-md" class="font-body text-body-md text-accent-light mt-2 max-w-2xl">
+            Temukan jenis layanan konsultasi, pendampingan non-litigasi, dan klinik hukum yang tersedia di Sekolah Tinggi Hukum.
+          </p>
+        </div>
+      </section>
+
+      <!-- Search & Filters -->
+      <section class="bg-surface-container-low border-b border-outline-variant py-6">
+        <div class="max-w-[1280px] mx-auto px-4 sm:px-6 lg:px-8">
+          <div class="grid grid-cols-1 md:grid-cols-12 gap-4 items-end">
+            <div class="md:col-span-5">
+              <label class="flex flex-col gap-1.5">
+                <span data-design-text-token="label-md" class="font-label text-label-md text-on-surface-strong">Cari Layanan</span>
+                <div class="relative flex items-center">
+                  <span class="material-symbols-outlined text-[20px] text-on-surface-variant absolute left-3 pointer-events-none" aria-hidden="true">search</span>
+                  <input id="search-input" type="search" placeholder="Cari kata kunci, misal: kontrak, waris, pidana..." class="w-full pl-10 pr-4 py-2.5 rounded-sm border border-outline bg-surface text-body-md text-on-surface focus:border-primary focus:ring-1 focus:ring-primary">
+                </div>
+              </label>
+            </div>
+            <div class="md:col-span-3">
+              <label class="flex flex-col gap-1.5">
+                <span data-design-text-token="label-md" class="font-label text-label-md text-on-surface-strong">Bidang Hukum</span>
+                <select id="filter-bidang" class="w-full px-3.5 py-2.5 rounded-sm border border-outline bg-surface text-body-md text-on-surface focus:border-primary focus:ring-1 focus:ring-primary">
+                  <option value="all">Semua Bidang Hukum</option>
+                  <option value="perdata">Hukum Perdata</option>
+                  <option value="pidana">Hukum Pidana</option>
+                  <option value="keluarga">Hukum Keluarga</option>
+                  <option value="ketenagakerjaan">Ketenagakerjaan</option>
+                  <option value="administrasi">Hukum Administrasi</option>
+                </select>
+              </label>
+            </div>
+            <div class="md:col-span-2">
+              <label class="flex flex-col gap-1.5">
+                <span data-design-text-token="label-md" class="font-label text-label-md text-on-surface-strong">Status</span>
+                <select id="filter-status" class="w-full px-3.5 py-2.5 rounded-sm border border-outline bg-surface text-body-md text-on-surface focus:border-primary focus:ring-1 focus:ring-primary">
+                  <option value="all">Semua Status</option>
+                  <option value="tersedia">Tersedia</option>
+                  <option value="terbatas">Antrean Terbatas</option>
+                </select>
+              </label>
+            </div>
+            <div class="md:col-span-2">
+              <button id="reset-filter" type="button" class="w-full px-4 py-2.5 rounded-sm border border-outline bg-surface text-label-lg text-primary hover:bg-surface-container transition-colors duration-state-change">
+                Atur Ulang
+              </button>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 3-Column Directory Grid -->
+      <section class="bg-surface py-12">
+        <div class="max-w-[1280px] mx-auto px-4 sm:px-6 lg:px-8">
+          <div class="flex items-center justify-between mb-6">
+            <p id="result-count" data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-variant">Menampilkan 6 layanan bantuan hukum</p>
+          </div>
+
+          <div id="services-grid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 items-stretch">
+            <article data-bidang="perdata" data-status="tersedia" class="service-card flex flex-col justify-between h-full p-6 bg-surface border border-outline-variant rounded-md">
+              <div>
+                <div class="flex items-center justify-between gap-2 mb-4">
+                  <span class="font-label text-label-md text-royal-blue">Hukum Perdata</span>
+                  <span class="font-label text-label-sm px-2.5 py-0.5 rounded-sm bg-success-container text-on-success-container">Tersedia</span>
+                </div>
+                <h2 class="font-headline text-title-lg text-on-surface-strong mb-2">Konsultasi Sengketa Kontrak &amp; Wanprestasi</h2>
+                <p class="font-body text-body-md text-on-surface mb-6">Pendampingan telaah perjanjian, penyusunan somasi, dan mediasi non-litigasi bagi masyarakat.</p>
+              </div>
+              <footer class="pt-4 border-t border-outline-variant">
+                <a href="../detail-layanan-hukum/DetailLayananHukum.html" class="inline-flex items-center gap-1.5 font-label text-label-lg text-primary hover:text-royal-blue">
+                  <span>Lihat Detail Layanan</span>
+                  <span class="material-symbols-outlined text-[18px]" aria-hidden="true">arrow_forward</span>
+                </a>
+              </footer>
+            </article>
+
+            <article data-bidang="keluarga" data-status="tersedia" class="service-card flex flex-col justify-between h-full p-6 bg-surface border border-outline-variant rounded-md">
+              <div>
+                <div class="flex items-center justify-between gap-2 mb-4">
+                  <span class="font-label text-label-md text-royal-blue">Hukum Keluarga</span>
+                  <span class="font-label text-label-sm px-2.5 py-0.5 rounded-sm bg-success-container text-on-success-container">Tersedia</span>
+                </div>
+                <h2 class="font-headline text-title-lg text-on-surface-strong mb-2">Bantuan Hukum Waris &amp; Perwalian Anak</h2>
+                <p class="font-body text-body-md text-on-surface mb-6">Konsultasi pembagian harta waris menurut KUHPerdata dan Kompilasi Hukum Islam.</p>
+              </div>
+              <footer class="pt-4 border-t border-outline-variant">
+                <a href="../detail-layanan-hukum/DetailLayananHukum.html" class="inline-flex items-center gap-1.5 font-label text-label-lg text-primary hover:text-royal-blue">
+                  <span>Lihat Detail Layanan</span>
+                  <span class="material-symbols-outlined text-[18px]" aria-hidden="true">arrow_forward</span>
+                </a>
+              </footer>
+            </article>
+
+            <article data-bidang="ketenagakerjaan" data-status="terbatas" class="service-card flex flex-col justify-between h-full p-6 bg-surface border border-outline-variant rounded-md">
+              <div>
+                <div class="flex items-center justify-between gap-2 mb-4">
+                  <span class="font-label text-label-md text-royal-blue">Ketenagakerjaan</span>
+                  <span class="font-label text-label-sm px-2.5 py-0.5 rounded-sm bg-warning-container text-on-warning-container">Antrean Terbatas</span>
+                </div>
+                <h2 class="font-headline text-title-lg text-on-surface-strong mb-2">Pendampingan Perselisihan Hubungan Industrial</h2>
+                <p class="font-body text-body-md text-on-surface mb-6">Konsultasi hak pesangon, pemutusan hubungan kerja, dan penyusunan risalah bipartit.</p>
+              </div>
+              <footer class="pt-4 border-t border-outline-variant">
+                <a href="../detail-layanan-hukum/DetailLayananHukum.html" class="inline-flex items-center gap-1.5 font-label text-label-lg text-primary hover:text-royal-blue">
+                  <span>Lihat Detail Layanan</span>
+                  <span class="material-symbols-outlined text-[18px]" aria-hidden="true">arrow_forward</span>
+                </a>
+              </footer>
+            </article>
+
+            <article data-bidang="pidana" data-status="tersedia" class="service-card flex flex-col justify-between h-full p-6 bg-surface border border-outline-variant rounded-md">
+              <div>
+                <div class="flex items-center justify-between gap-2 mb-4">
+                  <span class="font-label text-label-md text-royal-blue">Hukum Pidana</span>
+                  <span class="font-label text-label-sm px-2.5 py-0.5 rounded-sm bg-success-container text-on-success-container">Tersedia</span>
+                </div>
+                <h2 class="font-headline text-title-lg text-on-surface-strong mb-2">Konsultasi Pelaporan &amp; Hak Saksi/Korban</h2>
+                <p class="font-body text-body-md text-on-surface mb-6">Edukasi hukum acara pidana, pendampingan penyusunan laporan, dan perlindungan hak korban.</p>
+              </div>
+              <footer class="pt-4 border-t border-outline-variant">
+                <a href="../detail-layanan-hukum/DetailLayananHukum.html" class="inline-flex items-center gap-1.5 font-label text-label-lg text-primary hover:text-royal-blue">
+                  <span>Lihat Detail Layanan</span>
+                  <span class="material-symbols-outlined text-[18px]" aria-hidden="true">arrow_forward</span>
+                </a>
+              </footer>
+            </article>
+
+            <article data-bidang="administrasi" data-status="tersedia" class="service-card flex flex-col justify-between h-full p-6 bg-surface border border-outline-variant rounded-md">
+              <div>
+                <div class="flex items-center justify-between gap-2 mb-4">
+                  <span class="font-label text-label-md text-royal-blue">Hukum Administrasi</span>
+                  <span class="font-label text-label-sm px-2.5 py-0.5 rounded-sm bg-success-container text-on-success-container">Tersedia</span>
+                </div>
+                <h2 class="font-headline text-title-lg text-on-surface-strong mb-2">Konsultasi Sengketa Tata Usaha Negara</h2>
+                <p class="font-body text-body-md text-on-surface mb-6">Telaah keputusan pejabat tata usaha negara serta tata cara pengajuan upaya administratif.</p>
+              </div>
+              <footer class="pt-4 border-t border-outline-variant">
+                <a href="../detail-layanan-hukum/DetailLayananHukum.html" class="inline-flex items-center gap-1.5 font-label text-label-lg text-primary hover:text-royal-blue">
+                  <span>Lihat Detail Layanan</span>
+                  <span class="material-symbols-outlined text-[18px]" aria-hidden="true">arrow_forward</span>
+                </a>
+              </footer>
+            </article>
+
+            <article data-bidang="perdata" data-status="terbatas" class="service-card flex flex-col justify-between h-full p-6 bg-surface border border-outline-variant rounded-md">
+              <div>
+                <div class="flex items-center justify-between gap-2 mb-4">
+                  <span class="font-label text-label-md text-royal-blue">Hukum Perdata</span>
+                  <span class="font-label text-label-sm px-2.5 py-0.5 rounded-sm bg-warning-container text-on-warning-container">Antrean Terbatas</span>
+                </div>
+                <h2 class="font-headline text-title-lg text-on-surface-strong mb-2">Mediasi Sengketa Pertanahan &amp; Sewa-Menyewa</h2>
+                <p class="font-body text-body-md text-on-surface mb-6">Pemeriksaan dokumen alas hak tanah dan fasilitasi penyelesaian damai sengketa properti.</p>
+              </div>
+              <footer class="pt-4 border-t border-outline-variant">
+                <a href="../detail-layanan-hukum/DetailLayananHukum.html" class="inline-flex items-center gap-1.5 font-label text-label-lg text-primary hover:text-royal-blue">
+                  <span>Lihat Detail Layanan</span>
+                  <span class="material-symbols-outlined text-[18px]" aria-hidden="true">arrow_forward</span>
+                </a>
+              </footer>
+            </article>
+          </div>
+
+          <!-- Empty State (hidden by default, shown when filter returns 0) -->
+          <div id="empty-state" hidden class="py-16 text-center border border-outline-variant rounded-md bg-surface-container-low">
+            <span class="material-symbols-outlined text-[40px] text-on-surface-variant mb-3" aria-hidden="true">search_off</span>
+            <h2 class="font-headline text-headline-sm text-primary mb-2">Layanan Tidak Ditemukan</h2>
+            <p class="font-body text-body-md text-on-surface-variant max-w-md mx-auto mb-5">
+              Tidak ada layanan hukum yang sesuai dengan kata kunci atau filter yang Anda pilih.
+            </p>
+            <button id="empty-reset" type="button" class="px-5 py-2.5 rounded-sm bg-primary text-on-primary font-label text-label-lg hover:bg-secondary">Tampilkan Semua Layanan</button>
+          </div>
+
+          <!-- Pagination -->
+          <nav aria-label="Paginasi Layanan" class="mt-10 flex items-center justify-between border-t border-outline-variant pt-6">
+            <span class="font-body text-body-sm text-on-surface-variant">Halaman 1 dari 2</span>
+            <div class="flex items-center gap-2">
+              <button type="button" disabled class="px-3 py-1.5 rounded-sm border border-outline-variant text-label-md text-on-surface-variant opacity-50 cursor-not-allowed">Sebelumnya</button>
+              <button type="button" class="px-3.5 py-1.5 rounded-sm bg-primary text-on-primary font-label text-label-md">1</button>
+              <button type="button" class="px-3.5 py-1.5 rounded-sm border border-outline-variant text-on-surface font-label text-label-md hover:bg-surface-container-low">2</button>
+              <button type="button" class="px-3 py-1.5 rounded-sm border border-outline-variant text-label-md text-primary hover:bg-surface-container-low">Berikutnya</button>
+            </div>
+          </nav>
+        </div>
+      </section>
+    </main>
+
+    <!-- Footer 4 Kolom (#0D1B2A) -->
+    <footer class="bg-deep-navy text-on-deep-navy pt-14 pb-8">
+      <div class="max-w-[1280px] mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-10 pb-10 border-b border-secondary/40">
+          <div>
+            <div class="flex items-center gap-2.5 mb-4">
+              <span class="material-symbols-outlined text-accent text-[24px]" aria-hidden="true">balance</span>
+              <span class="font-headline text-title-lg text-on-deep-navy">Sekolah Tinggi Hukum</span>
+            </div>
+            <p class="font-body text-body-sm text-accent-light">Institusi pendidikan tinggi hukum dan pusat layanan bantuan hukum yang berkomitmen pada integritas akademik.</p>
+          </div>
+          <div>
+            <h3 class="font-title text-title-sm text-on-deep-navy mb-4">Institusi &amp; Akademik</h3>
+            <ul class="space-y-2.5 font-body text-body-sm text-accent-light">
+              <li><a href="../profil-institusi/ProfilInstitusi.html" class="hover:text-on-deep-navy">Profil &amp; Sambutan Ketua</a></li>
+              <li><a href="../profil-institusi/ProfilInstitusi.html#program-studi" class="hover:text-on-deep-navy">Program Studi</a></li>
+            </ul>
+          </div>
+          <div>
+            <h3 class="font-title text-title-sm text-on-deep-navy mb-4">Layanan &amp; Publikasi</h3>
+            <ul class="space-y-2.5 font-body text-body-sm text-accent-light">
+              <li><a href="DirektoriLayananHukum.html" class="hover:text-on-deep-navy">Direktori Layanan Hukum</a></li>
+              <li><a href="../permohonan-konsultasi/PermohonanKonsultasi.html" class="hover:text-on-deep-navy">Permohonan Konsultasi</a></li>
+              <li><a href="../artikel-hukum/ArtikelHukum.html" class="hover:text-on-deep-navy">Artikel Hukum</a></li>
+            </ul>
+          </div>
+          <div>
+            <h3 class="font-title text-title-sm text-on-deep-navy mb-4">Kontak Resmi</h3>
+            <ul class="space-y-2.5 font-body text-body-sm text-accent-light">
+              <li>Jl. Dharma Hukum No. 45, Jakarta Pusat</li>
+              <li>Email: sekretariat@sth.ac.id</li>
+            </ul>
+          </div>
+        </div>
+        <div class="pt-6 text-center sm:text-left font-body text-body-sm text-accent-light">
+          © 2026 Sekolah Tinggi Hukum (STH). Seluruh hak cipta dilindungi.
+        </div>
+      </div>
+    </footer>
+  </div>
+
+  <script>
+    const searchInput = document.getElementById('search-input');
+    const filterBidang = document.getElementById('filter-bidang');
+    const filterStatus = document.getElementById('filter-status');
+    const cards = document.querySelectorAll('.service-card');
+    const emptyState = document.getElementById('empty-state');
+    const grid = document.getElementById('services-grid');
+    const countEl = document.getElementById('result-count');
+
+    function applyFilter() {
+      const q = (searchInput.value || '').toLowerCase();
+      const b = filterBidang.value;
+      const s = filterStatus.value;
+      let visible = 0;
+      cards.forEach(c => {
+        const text = c.textContent.toLowerCase();
+        const matchQ = !q || text.includes(q);
+        const matchB = b === 'all' || c.dataset.bidang === b;
+        const matchS = s === 'all' || c.dataset.status === s;
+        if (matchQ && matchB && matchS) {
+          c.removeAttribute('hidden');
+          visible++;
+        } else {
+          c.setAttribute('hidden', '');
+        }
+      });
+      countEl.textContent = `Menampilkan ${visible} layanan bantuan hukum`;
+      if (visible === 0) {
+        grid.setAttribute('hidden', '');
+        emptyState.removeAttribute('hidden');
+      } else {
+        grid.removeAttribute('hidden');
+        emptyState.setAttribute('hidden', '');
+      }
+    }
+
+    function resetFilters() {
+      searchInput.value = '';
+      filterBidang.value = 'all';
+      filterStatus.value = 'all';
+      applyFilter();
+    }
+
+    searchInput.addEventListener('input', applyFilter);
+    filterBidang.addEventListener('change', applyFilter);
+    filterStatus.addEventListener('change', applyFilter);
+    document.getElementById('reset-filter').addEventListener('click', resetFilters);
+    document.getElementById('empty-reset').addEventListener('click', resetFilters);
+  </script>
+
+
+</body></html>
